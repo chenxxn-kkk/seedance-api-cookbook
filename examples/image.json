@@ -1,0 +1,12 @@
+{
+  "model": "seedance-2.5",
+  "mode": "image_to_video",
+  "seedance_mode": "first_frame",
+  "prompt": "Use the supplied image as the opening frame. Move the camera gently toward the cup, keeping its handle and glaze consistent.",
+  "input_images": [
+    "https://assets.example.invalid/blue-cup.jpg"
+  ],
+  "resolution": "720p",
+  "duration_seconds": 5,
+  "aspect_ratio": "adaptive"
+}

@@ -1,0 +1,8 @@
+{
+  "model": "seedance-2-fast",
+  "mode": "text_to_video",
+  "prompt": "A tracking shot following a toy sailboat across a sunlit pond.",
+  "resolution": "720p",
+  "duration_seconds": 5,
+  "aspect_ratio": "16:9"
+}

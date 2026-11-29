@@ -1,0 +1,11 @@
+{
+  "model": "seedance-2.5",
+  "mode": "video_to_video",
+  "prompt": "Follow the camera movement in the reference clip. Change the porcelain cup to blue glazed ceramic and keep the lighting soft.",
+  "input_videos": [
+    "https://assets.example.invalid/camera-move.mp4"
+  ],
+  "resolution": "720p",
+  "duration_seconds": 5,
+  "aspect_ratio": "16:9"
+}

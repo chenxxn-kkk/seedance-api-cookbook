@@ -1,0 +1,8 @@
+{
+  "model": "seedance-2.5",
+  "mode": "text_to_video",
+  "prompt": "A locked-off shot of a blue ceramic cup on a sunlit kitchen table. Steam rises slowly. Quiet room tone.",
+  "resolution": "720p",
+  "duration_seconds": 5,
+  "aspect_ratio": "16:9"
+}

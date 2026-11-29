@@ -1,0 +1,107 @@
+{
+  "checked": "2026-11-29",
+  "settlement_usd_per_credit": 0.01,
+  "models": {
+    "seedance-2.5": {
+      "output": {
+        "480p": 5,
+        "720p": 12,
+        "1080p": 21
+      },
+      "video_input": {
+        "480p": 3,
+        "720p": 7,
+        "1080p": 13
+      },
+      "max_seconds": 30
+    },
+    "seedance-2.5-wide": {
+      "output": {
+        "480p": 8,
+        "720p": 18,
+        "1080p": 45
+      },
+      "video_input": {
+        "480p": 5,
+        "720p": 11,
+        "1080p": 27
+      },
+      "max_seconds": 30
+    },
+    "seedance-2": {
+      "output": {
+        "480p": 4,
+        "720p": 9,
+        "1080p": 20,
+        "4k": 39
+      },
+      "video_input": {
+        "480p": 3,
+        "720p": 5,
+        "1080p": 12,
+        "4k": 24
+      },
+      "max_seconds": 15
+    },
+    "seedance-2-fast": {
+      "output": {
+        "480p": 3,
+        "720p": 6
+      },
+      "video_input": {
+        "480p": 2,
+        "720p": 4
+      },
+      "max_seconds": 15
+    },
+    "seedance-2-mini": {
+      "output": {
+        "480p": 2,
+        "720p": 3
+      },
+      "video_input": {
+        "480p": 1,
+        "720p": 2
+      },
+      "max_seconds": 15
+    },
+    "seedance-2-wide": {
+      "output": {
+        "480p": 6,
+        "720p": 13,
+        "1080p": 29,
+        "4k": 59
+      },
+      "video_input": {
+        "480p": 4,
+        "720p": 8,
+        "1080p": 18,
+        "4k": 36
+      },
+      "max_seconds": 15
+    },
+    "seedance-2-fast-wide": {
+      "output": {
+        "480p": 5,
+        "720p": 10
+      },
+      "video_input": {
+        "480p": 3,
+        "720p": 6
+      },
+      "max_seconds": 15
+    },
+    "seedance-2-mini-wide": {
+      "output": {
+        "480p": 3,
+        "720p": 6
+      },
+      "video_input": {
+        "480p": 2,
+        "720p": 4
+      },
+      "max_seconds": 15
+    }
+  },
+  "source": "https://callirra.com/advantages/seedance"
+}
